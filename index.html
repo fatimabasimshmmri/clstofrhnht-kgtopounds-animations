@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <script src="script.js"></script>
+        <link rel="stylesheet" href="stylesheet.css">
+        <title>Conversion website</title>
+    </head>
+    <body>
+
+    <form>
+        <hr>
+        <h1>Temperature section</h1>
+    <p>Enter the temperature in celsius:</p>
+    <input type="number" id="celsius"required >
+    <button onclick="calcCelsius()">Calculate</button>
+        <br>
+        <div id="errorMessage1" class="error-message">Invalid Input</div>
+
+    <p>Enter the temperature in farhenheit:</p>
+    <input type="number" id="farhen" required>
+    <button onclick="calcFarhen()">Calculate</button>
+        <br>
+        <div id="errorMessage2" class="error-message">Invalid Input</div>
+
+
+<hr>
+        <h1>Weight section</h1>
+        <p >Enter the weight in pounds:</p>
+        <input type="number" id="pounds"required >
+        <button onclick="calcKg()">Calculate</button>
+        <br>
+        <div id="errorMessage3" class="error-message">Invalid Input</div>
+
+        <p>Enter the weight in kg:</p>
+        <input type="number" id="kg" required>
+        <button onclick="calcPounds()">Calculate</button>
+        <br>
+        <div id="errorMessage4" class="error-message">Invalid Input</div>
+        <hr>
+    </form>
+
+    </body>
+</html>
