@@ -7,37 +7,44 @@
     </head>
     <body>
 
-    <form>
-        <hr>
-        <h1>Temperature section</h1>
-    <p>Enter the temperature in celsius:</p>
-    <input type="number" id="celsius"required >
-    <button onclick="calcCelsius()">Calculate</button>
-        <br>
-        <div id="errorMessage1" class="error-message">Invalid Input</div>
+    
+    <div class="container" id="container">
 
-    <p>Enter the temperature in farhenheit:</p>
-    <input type="number" id="farhen" required>
-    <button onclick="calcFarhen()">Calculate</button>
-        <br>
-        <div id="errorMessage2" class="error-message">Invalid Input</div>
+        <div class="box" id="temp">
+            
+                <hr>
+                <h1>Temp. section</h1>
+            <p>Enter temperature, celsius:</p>
+            <input type="number" id="celsius"required >
+            <button onclick="calcCelsius()">Calculate</button>
+                <br>
+                <div id="errorMessage1" class="error-message">Invalid Input</div>
 
+            <p>Enter temperature, farhenheit:</p>
+            <input type="number" id="farhen" required>
+            <button onclick="calcFarhen()">Calculate</button>
+                <br>
+                <div id="errorMessage2" class="error-message">Invalid Input</div>
+        </div>
 
-<hr>
-        <h1>Weight section</h1>
-        <p >Enter the weight in pounds:</p>
-        <input type="number" id="pounds"required >
-        <button onclick="calcKg()">Calculate</button>
-        <br>
-        <div id="errorMessage3" class="error-message">Invalid Input</div>
+        <div class="box" id="weight">
+            <hr>
+            <h1>Weight section</h1>
+            <p >Enter weight, pounds:</p>
+            <input type="number" id="pounds"required >
+            <button onclick="calcKg()">Calculate</button>
+            <br>
+            <div id="errorMessage3" class="error-message">Invalid Input</div>
 
-        <p>Enter the weight in kg:</p>
-        <input type="number" id="kg" required>
-        <button onclick="calcPounds()">Calculate</button>
-        <br>
-        <div id="errorMessage4" class="error-message">Invalid Input</div>
-        <hr>
-    </form>
+            <p>Enter weight, kg:</p>
+            <input type="number" id="kg" required>
+            <button onclick="calcPounds()">Calculate</button>
+            <br>
+            <div id="errorMessage4" class="error-message">Invalid Input</div>
+        </div>
+    </>
+
+    </div>
 
     </body>
 </html>

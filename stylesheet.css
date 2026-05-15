@@ -1,18 +1,27 @@
 body{
     background-color: burlywood;
+    font-family:'Courier New', Courier, monospace
 }
 
-form{
-    background-color: ghostwhite;
-    font-family: "Microsoft JhengHei UI";
-    border-radius: 0.5em;
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    text-align: center;
-    width: 350px;
-    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+.container{ 
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  flex-flow: wrap;
+  padding: 20px;
+}
+
+.box{
+  font-style: italic;
+  text-align: left;
+  width: 21.875rem;
+  padding: 1rem;
+  background-color: #fff;
+  border-radius: 11px;
+  box-shadow: 0 3px 10px var(--primary-shadow); 
+  border:1px solid gray;
+  font-size: 18px;
+
 }
 
 #errorMessage1, #errorMessage2,#errorMessage3,#errorMessage4{
