@@ -1,5 +1,5 @@
 body{
-    background-color: burlywood;
+    background-color: rgb(135, 135, 135);
     font-family:'Courier New', Courier, monospace
 }
 
@@ -9,19 +9,29 @@ body{
   flex-direction: row;
   flex-flow: wrap;
   padding: 20px;
+  margin-left: 300px;
 }
 
-.box{
+.box {
   font-style: italic;
   text-align: left;
+  color: #fff;
   width: 21.875rem;
   padding: 1rem;
-  background-color: #fff;
+  margin-left: 5px;
   border-radius: 11px;
   box-shadow: 0 3px 10px var(--primary-shadow); 
-  border:1px solid gray;
+  border: 1px solid gray;
   font-size: 18px;
+  background: linear-gradient(to bottom, #001f3f 0%, #001f3f 100%);
+  background: linear-gradient(to bottom, #001f3f 0%, #001f3f 50%, #001f3f 92%, #ff0000 100%);
+  background-size: 100% 200%;
+  background-position: top center;
+  transition: background-position 0.4s ease-out; 
+}
 
+.box:hover {
+  background-position: bottom center;
 }
 
 #errorMessage1, #errorMessage2,#errorMessage3,#errorMessage4{
